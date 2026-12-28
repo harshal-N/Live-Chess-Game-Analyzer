@@ -1,8 +1,24 @@
 # ♟️ Live Chess Game Analyzer
 
-\<p align="center">   \*\*Computer Vision Meets Chess Engine Analysis\*\* \</p>
+<p align="center">
+  <strong>Computer Vision Meets Chess Engine Analysis</strong>
+</p>
 
-\<p align="center">   ![Python]\([https://img.shields.io/badge/Python-3.12-blue?logo=python](https://img.shields.io/badge/Python-3.12-blue?logo=python))   ![YOLO]\([https://img.shields.io/badge/YOLO-Object%20Detection-purple](https://img.shields.io/badge/YOLO-Object%20Detection-purple))   ![Stockfish]\([https://img.shields.io/badge/Engine-Stockfish-lightgrey](https://img.shields.io/badge/Engine-Stockfish-lightgrey))   ![Platform]\([https://img.shields.io/badge/Platform-Windows-blue?logo=windows](https://img.shields.io/badge/Platform-Windows-blue?logo=windows))   ![Version]\([https://img.shields.io/badge/Version-1.0.0-success](https://img.shields.io/badge/Version-1.0.0-success)) \</p>
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  </a>
+  <a href="https://www.ultralytics.com/">
+    <img src="https://img.shields.io/badge/YOLO-Object_Detection-8A2BE2?style=for-the-badge" alt="YOLO">
+  </a>
+  <a href="https://stockfishchess.org/">
+    <img src="https://img.shields.io/badge/Stockfish-Chess_Engine-333333?style=for-the-badge" alt="Stockfish">
+  </a>
+  <a href="https://www.microsoft.com/windows">
+    <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows">
+  </a>
+  <img src="https://img.shields.io/badge/Release-v1.0.0-2ea44f?style=for-the-badge" alt="Version 1.0.0">
+</p>
 
 ## 📌 Overview
 
@@ -40,7 +56,7 @@ The application follows this process:
 
 ## 📥 Download
 
-\<badge>Latest Release: v1.0.0\</badge>
+<badge>Latest Release: v1.0.0</badge>
 
 [**⬇️ Download for Windows**](https://github.com/harshal-N/Live-Chess-Game-Analyzer/releases/latest)
 
