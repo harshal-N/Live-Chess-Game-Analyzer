@@ -1,0 +1,49 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Local Stockfish binary (download separately; do not commit the EXE)
+stockfish.exe
+stockfish/
+
+# Downloaded model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+
+# App-generated board snapshots and state files
+last_fen.txt
+last_board.jpg
+last_detection.jpg
+last_board_raw.jpg
+exe_debug_log.txt
+*.log
+
+# Archives and local installers
+*.rar
+*.zip
+*.7z
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+hf_token*
+huggingface_token*
+kaggle.json
+
+# Windows/macOS metadata
+Thumbs.db
+.DS_Store

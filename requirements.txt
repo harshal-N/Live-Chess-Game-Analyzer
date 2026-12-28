@@ -1,0 +1,23 @@
+# Live Chess Game Analyzer - direct Python dependencies
+#
+# Install with:
+#   python -m pip install -r requirements.txt
+#
+# Use the same Python version and compatible torch/torchvision pair
+# that you used for your successful Windows build.
+# Versions are intentionally unpinned because the exact working versions
+# are not recorded in the repository yet.
+
+# Application dependencies
+opencv-python
+mss
+numpy
+python-chess
+ultralytics
+huggingface-hub
+pynput
+torch
+torchvision
+
+# Build dependency (used by build_chess_analyzer.bat)
+pyinstaller
