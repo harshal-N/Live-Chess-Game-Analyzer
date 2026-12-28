@@ -91,6 +91,6 @@ This application is intended for **educational purposes, personal practice and o
 
 ---
 
-\<p align="center">
-&#x20; \*\*♟️ Live Chess Game Analyzer\*\*
-\</p>
+<p align="center">
+  <strong>♟️ Live Chess Game Analyzer</strong>
+</p>
