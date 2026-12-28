@@ -56,13 +56,13 @@ The application follows this process:
 
 ## 📥 Download
 
-<badge>Latest Release: v1.0.0</badge>
+**Latest Release:** v1.0.0
 
 [**⬇️ Download for Windows**](https://github.com/harshal-N/Live-Chess-Game-Analyzer/releases/latest)
 
 ### Installation
 
-1. Download the RAR archive from the Releases page.
+1. Download the ZIP archive from the Releases page.
 2. Extract it using WinRAR or 7-Zip.
 3. Open the extracted `ChessAnalyzer` folder.
 4. Run `ChessAnalyzer.exe`.
