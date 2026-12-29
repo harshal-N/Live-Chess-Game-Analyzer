@@ -91,6 +91,14 @@ This application is intended for **educational purposes, personal practice and o
 
 ---
 
+## 📸 Application Preview
+
+<p align="center">
+  <img src="main-analyzer.webp"
+       alt="Live Chess Game Analyzer"
+       width="900">
+</p>
+
 <p align="center">
   <strong>♟️ Live Chess Game Analyzer</strong>
 </p>
