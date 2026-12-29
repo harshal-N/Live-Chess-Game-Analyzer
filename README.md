@@ -81,15 +81,30 @@ This application is intended for **educational purposes, personal practice and o
 
 **Play fair. Use responsibly.**
 
-## 🔮 Future Improvements
+## 🔄 Board Refresh & Troubleshooting
 
-- Improved chess piece detection.
-- Enhanced board recognition.
-- Better move explanations.
-- Additional analysis features.
-- Improved user interface.
+The application includes a **Refresh Board** button to update the detected chessboard position.
 
----
+You may need to click **Refresh Board** in the following situations:
+
+- **Opponent Castles:** After your opponent performs castling, refresh the board so the updated king and rook positions are detected.
+- **No Moves Displayed:** If the analyzer does not display any recommended moves, click Refresh Board to re-detect the current position.
+- **Board Not Updated:** If the displayed position or recommendations appear outdated or incorrect, refresh the board.
+
+**Tip:** Always make sure the complete chessboard is visible before refreshing.
+
+## 🌐 Browser Compatibility
+
+**Currently supported browser:**
+- Google Chrome
+
+**Supported chess platforms:**
+- Chess.com
+- Lichess
+
+The application uses screen capture and active-window detection to recognize the chessboard. Make sure your chess game is open in Google Chrome before starting the analyzer.
+
+Other browsers are not officially supported in this release.
 
 ## 📸 Application Preview
 
